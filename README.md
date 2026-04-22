@@ -3,16 +3,16 @@
 A modern and fully responsive restaurant listing and cart management web application built using the React and Redux ecosystem. Users can browse nearby restaurants, view details, select food items, and manage their cart easily across different devices.
 
 🚀 Features
-📍 List nearby restaurants on the homepage
-⭐ View restaurant details (rating, minimum order amount, delivery fee, delivery time, etc.)
-🍕 Browse foods inside each restaurant
-🛒 Add items to the cart
-➕ Increase / ➖ decrease item quantity
-❌ Remove items from the cart
-💰 Automatic total price calculation
-🔔 Toast notifications with React Toastify
-⚡ Asynchronous state management with Redux Thunk
-🌐 Mock API using JSON Server
+- 📍 List nearby restaurants on the homepage
+- ⭐ View restaurant details (rating, minimum order amount, delivery fee, delivery time, etc.)
+- 🍕 Browse foods inside each restaurant
+- 🛒 Add items to the cart
+- ➕ Increase / ➖ decrease item quantity
+- ❌ Remove items from the cart
+- 💰 Automatic total price calculation
+- 🔔 Toast notifications with React Toastify
+- ⚡ Asynchronous state management with Redux Thunk
+- 🌐 Mock API using JSON Server
 🧰 Tech Stack
 ⚛️ React
 🧠 Redux
