@@ -13,18 +13,18 @@ A modern and fully responsive restaurant listing and cart management web applica
 - 🔔 Toast notifications with React Toastify
 - ⚡ Asynchronous state management with Redux Thunk
 - 🌐 Mock API using JSON Server
-🧰 Tech Stack
-⚛️ React
-🧠 Redux
-🔗 React-Redux
-⚡ Redux Thunk
-🔔 React Toastify
-🆔 UUID
-🧭 React Router DOM
-🌐 JSON Server
-📡 Axios
-🎨 Tailwind CSS (v3)
-🎯 React Icons
+- 🧰 Tech Stack
+- ⚛️ React
+- 🧠 Redux
+- 🔗 React-Redux
+- ⚡ Redux Thunk
+- 🔔 React Toastify
+- 🆔 UUID
+- 🧭 React Router DOM
+- 🌐 JSON Server
+- 📡 Axios
+- 🎨 Tailwind CSS (v3)
+- 🎯 React Icons
 
 🧪 API (JSON Server)
 
